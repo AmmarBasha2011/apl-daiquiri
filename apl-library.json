@@ -1,20 +1,20 @@
 {
-  "name": "daiquiri",
-  "package": "daiquiri",
-  "version": "1.0.0",
-  "title": "مكتبة daiquiri — مكتبة daiquiri للغة APL للغة APL",
-  "description": "مكتبة daiquiri للغة APL. كلمات عربية للغة APL تلف حزمة daiquiri.",
-  "entry": "daiquiri_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "daiquiri"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "daiquiri"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-daiquiri"
+ "name": "daiquiri",
+ "package": "daiquiri",
+ "version": "1.0.0",
+ "title": "مكتبة daiquiri للغة APL",
+ "description": "مكتبة daiquiri للغة APL. كلمات عربية للغة APL تلف حزمة daiquiri.",
+ "entry": "daiquiri_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "daiquiri"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "daiquiri"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-daiquiri"
 }
