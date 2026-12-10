@@ -3,7 +3,7 @@
  "package": "daiquiri",
  "version": "1.0.0",
  "title": "مكتبة daiquiri للغة APL",
- "description": "مكتبة daiquiri للغة APL. كلمات عربية للغة APL تلف حزمة daiquiri.",
+ "description": "إعداد تسجيل بايثون بسهولة بأسماء عربية: كشف الطرفية، والسجلات الملوّنة، والبيانات الإضافية.",
  "entry": "daiquiri_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
